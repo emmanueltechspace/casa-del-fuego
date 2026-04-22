@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa Del Fuego — Fiesta Bar, Aberdeen</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION
+       ============================ -->
+  <nav>
+    <a href="#hero" class="nav-logo">Casa Del <span>Fuego</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">Local</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="nav-dropdown">
+        <a href="#menu">Menu ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="#menu">Dishes</a></li>
+          <li><a href="#menu">Drinks</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <a href="#reservation" class="nav-reserve-btn">Reserve a Table</a>
+
+    <div class="nav-hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-close" style="position:absolute;top:28px;right:32px;font-size:1.5rem;color:#fff;background:none;border:none;cursor:pointer;">✕</button>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#reservation">Reservation</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ============================
+       HERO
+       ============================ -->
+  <section id="hero">
+    <div class="hero-carousel">
+      <div class="hero-slide active"></div>
+      <div class="hero-slide"></div>
+      <div class="hero-slide"></div>
+      <div class="hero-slide"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-tag">Aberdeen's Fiesta Bar</div>
+      <h1 class="hero-title">
+        <span class="line"><span>House</span></span>
+        <span class="line"><span>of Fire</span></span>
+        <span class="line"><span>& Flavour</span></span>
+      </h1>
+      <p class="hero-subtitle">
+        Bold cocktails, unforgettable nights, and a vibrant energy in the heart of Aberdeen.
+        This is Casa Del Fuego.
+      </p>
+      <div class="hero-ctas">
+        <a href="#reservation" class="btn-primary">
+          Reserve a Table
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#menu" class="btn-outline">View Menu</a>
+      </div>
+    </div>
+
+    <div class="hero-dots">
+      <div class="hero-dot active" data-index="0"></div>
+      <div class="hero-dot" data-index="1"></div>
+      <div class="hero-dot" data-index="2"></div>
+      <div class="hero-dot" data-index="3"></div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================
+       LOCATION BANNER
+       ============================ -->
+  <div id="location-banner">
+    <div class="location-text">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      Academy Centre Courtyard, Aberdeen
+    </div>
+    <a href="#contact" class="location-link">
+      Get Directions
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+
+  <!-- ============================
+       ABOUT / WHO WE ARE
+       ============================ -->
+  <section id="about">
+    <div class="reveal-left">
+      <p class="about-label">Who We Are</p>
+      <h2 class="section-title">A Vibrant Fiesta Bar in Aberdeen</h2>
+      <p class="section-body">
+        Casa Del Fuego was created for people who love great food, bold cocktails, and unforgettable nights out.
+        We bring the energy, the flavour, and the fire — every single night.
+      </p>
+      <p class="section-body" style="margin-top: -16px;">
+        Whether you're celebrating something special or just looking for a place that feels alive,
+        you've found your spot. Welcome to the house of fire.
+      </p>
+      <a href="#reservation" class="btn-primary">
+        Book Your Table
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="about-image-grid reveal-right">
+      <div class="about-img"></div>
+      <div class="about-img"></div>
+      <div class="about-img"></div>
+    </div>
+  </section>
+
+  <!-- ============================
+       WHAT WE DO
+       ============================ -->
+  <section id="what-we-do">
+    <div class="what-we-do-header">
+      <h2 class="section-title reveal">What We Do</h2>
+      <a href="#menu" class="btn-outline reveal delay-1">Explore Menu</a>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card reveal delay-1">
+        <p class="feature-number">01</p>
+        <h3 class="feature-title">Signature Cocktails</h3>
+        <p class="feature-body">
+          Handcrafted drinks made with bold flavours and premium spirits. Every cocktail tells a story of fire, passion, and creativity.
+        </p>
+      </div>
+      <div class="feature-card reveal delay-2">
+        <p class="feature-number">02</p>
+        <h3 class="feature-title">Bold Cuisine</h3>
+        <p class="feature-body">
+          A menu built for adventure — from fiery mains to refreshing salads, every dish is crafted with care and served with style.
+        </p>
+      </div>
+      <div class="feature-card reveal delay-3">
+        <p class="feature-number">03</p>
+        <h3 class="feature-title">High-Energy Atmosphere</h3>
+        <p class="feature-body">
+          The music. The people. The vibe. Casa Del Fuego is Aberdeen's destination for celebrations, social gatherings, and great nights.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       IMAGE MARQUEE
+       ============================ -->
+  <div id="marquee">
+    <div class="marquee-track">
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <!-- Duplicates for seamless loop -->
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+      <div class="marquee-item"></div>
+    </div>
+  </div>
+
+  <!-- ============================
+       MENU
+       ============================ -->
+  <section id="menu">
+    <div class="menu-header reveal">
+      <p class="about-label">Our Menu</p>
+      <h2 class="section-title">Fire-Kissed Flavours</h2>
+    </div>
+
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active" data-tab="tab-mains">Mains</button>
+      <button class="tab-btn" data-tab="tab-sides">Sides</button>
+      <button class="tab-btn" data-tab="tab-desserts">Desserts</button>
+      <button class="tab-btn" data-tab="tab-salads">Salads</button>
+      <button class="tab-btn" data-tab="tab-drinks">Drinks</button>
+    </div>
+
+    <!-- MAINS -->
+    <div class="menu-panel active" id="tab-mains">
+      <div class="menu-item">
+        <span class="menu-item-name">Fuego Chicken Skewers</span>
+        <span class="menu-item-desc">Marinated chicken thighs, smoky chipotle glaze, served with charred corn salsa.</span>
+        <span class="menu-item-price">£14.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Slow-Braised Short Rib</span>
+        <span class="menu-item-desc">12-hour braised beef short rib, roasted pepper sauce, crispy shallots.</span>
+        <span class="menu-item-price">£19.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Spiced Lamb Flatbread</span>
+        <span class="menu-item-desc">Hand-stretched flatbread, slow-cooked spiced lamb, pomegranate, mint yoghurt.</span>
+        <span class="menu-item-price">£13.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Smoky Prawn Tacos</span>
+        <span class="menu-item-desc">Three soft tacos, king prawns, mango slaw, chipotle cream, lime.</span>
+        <span class="menu-item-price">£12.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Casa Burger</span>
+        <span class="menu-item-desc">Double smash patty, pepper jack cheese, fire-roasted jalapeños, casa sauce.</span>
+        <span class="menu-item-price">£16.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Halloumi & Veggie Platter</span>
+        <span class="menu-item-desc">Grilled halloumi, roasted peppers, hummus, olives, warm pita.</span>
+        <span class="menu-item-price">£11.50</span>
+      </div>
+    </div>
+
+    <!-- SIDES -->
+    <div class="menu-panel" id="tab-sides">
+      <div class="menu-item">
+        <span class="menu-item-name">Truffle Fries</span>
+        <span class="menu-item-desc">Crispy hand-cut fries, truffle oil, parmesan, parsley.</span>
+        <span class="menu-item-price">£5.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Charred Corn</span>
+        <span class="menu-item-desc">Fire-roasted corn on the cob, chilli butter, lime zest.</span>
+        <span class="menu-item-price">£4.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Loaded Nachos</span>
+        <span class="menu-item-desc">Tortilla chips, melted cheese, jalapeños, guacamole, sour cream.</span>
+        <span class="menu-item-price">£8.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Spiced Sweet Potato</span>
+        <span class="menu-item-desc">Wedge-cut sweet potato fries, house spice blend, sriracha dip.</span>
+        <span class="menu-item-price">£5.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Garlic Bread</span>
+        <span class="menu-item-desc">Toasted sourdough, roasted garlic butter, fresh herbs.</span>
+        <span class="menu-item-price">£4.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Patatas Bravas</span>
+        <span class="menu-item-desc">Fried potatoes, spicy tomato sauce, aioli.</span>
+        <span class="menu-item-price">£5.50</span>
+      </div>
+    </div>
+
+    <!-- DESSERTS -->
+    <div class="menu-panel" id="tab-desserts">
+      <div class="menu-item">
+        <span class="menu-item-name">Churros con Chocolate</span>
+        <span class="menu-item-desc">Classic churros, cinnamon sugar, warm dark chocolate dipping sauce.</span>
+        <span class="menu-item-price">£7.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Tres Leches Cake</span>
+        <span class="menu-item-desc">Light sponge soaked in three milks, fresh cream, caramel drizzle.</span>
+        <span class="menu-item-price">£7.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Fiery Brownie</span>
+        <span class="menu-item-desc">Dark chocolate brownie, chilli-infused ganache, vanilla ice cream.</span>
+        <span class="menu-item-price">£7.50</span>
+      </div>
+    </div>
+
+    <!-- SALADS -->
+    <div class="menu-panel" id="tab-salads">
+      <div class="menu-item">
+        <span class="menu-item-name">Casa Salad</span>
+        <span class="menu-item-desc">Mixed greens, avocado, cherry tomatoes, red onion, lime vinaigrette.</span>
+        <span class="menu-item-price">£9.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Chicken Caesar</span>
+        <span class="menu-item-desc">Grilled chicken, romaine lettuce, parmesan shavings, house Caesar dressing.</span>
+        <span class="menu-item-price">£12.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Roasted Pepper & Feta</span>
+        <span class="menu-item-desc">Fire-roasted peppers, crumbled feta, rocket, balsamic glaze.</span>
+        <span class="menu-item-price">£10.50</span>
+      </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="menu-panel" id="tab-drinks">
+      <div class="menu-item">
+        <span class="menu-item-name">Casa Negroni</span>
+        <span class="menu-item-desc">Smoky mezcal, campari, sweet vermouth, orange peel.</span>
+        <span class="menu-item-price">£11.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Fire Margarita</span>
+        <span class="menu-item-desc">Tequila blanco, triple sec, fresh lime, chilli-salt rim.</span>
+        <span class="menu-item-price">£10.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Passion Paloma</span>
+        <span class="menu-item-desc">Tequila, passionfruit, grapefruit soda, fresh mint.</span>
+        <span class="menu-item-price">£10.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Espresso Martini</span>
+        <span class="menu-item-desc">Vodka, Kahlúa, fresh espresso, house caramel foam.</span>
+        <span class="menu-item-price">£11.50</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Mango Mule</span>
+        <span class="menu-item-desc">Vodka, fresh mango, ginger beer, lime.</span>
+        <span class="menu-item-price">£10.00</span>
+      </div>
+      <div class="menu-item">
+        <span class="menu-item-name">Casa Sangria</span>
+        <span class="menu-item-desc">Red wine, brandy, fresh citrus fruits, cinnamon, house spice blend.</span>
+        <span class="menu-item-price">£9.50</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       TESTIMONIALS
+       ============================ -->
+  <section id="testimonials">
+    <div class="testimonials-header reveal">
+      <p class="about-label">What People Say</p>
+      <h2 class="section-title">The Fire Speaks for Itself</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal delay-1">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">
+          "Amazing atmosphere, great drinks, and a place that really brings energy to Aberdeen.
+          Nowhere else quite like it."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background-image:url('https://i.pravatar.cc/80?img=11')"></div>
+          <div>
+            <p class="author-name">Reacher</p>
+            <p class="author-tag">Regular Guest</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-2">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">
+          "A stylish spot for cocktails, celebrations, and a memorable night out.
+          The Fire Margarita is unreal — I've been back three times."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background-image:url('https://i.pravatar.cc/80?img=33')"></div>
+          <div>
+            <p class="author-name">Nathan</p>
+            <p class="author-tag">Birthday Celebration</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-3">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">
+          "Casa Del Fuego feels fresh, exciting, and different from the usual bar experience.
+          The energy in this place is something else entirely."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background-image:url('https://i.pravatar.cc/80?img=57')"></div>
+          <div>
+            <p class="author-name">Negley</p>
+            <p class="author-tag">First Visit</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       RESERVATION
+       ============================ -->
+  <section id="reservation">
+    <div>
+      <p class="reserve-label reveal">Book a Table</p>
+      <h2 class="section-title reveal delay-1">Reserve Your Night at Casa Del Fuego</h2>
+      <p class="reserve-body reveal delay-2">
+        Ready to experience the fire? Fill in your details and we'll confirm your reservation.
+        Booking details will be fully available soon — we'll be in touch right away.
+      </p>
+    </div>
+
+    <div class="reserve-form reveal delay-1">
+      <form id="reserveForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Your first name" required />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Your last name" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" required />
+          </div>
+          <div class="form-group">
+            <label>Time</label>
+            <select required>
+              <option value="">Select time</option>
+              <option>17:00</option><option>17:30</option>
+              <option>18:00</option><option>18:30</option>
+              <option>19:00</option><option>19:30</option>
+              <option>20:00</option><option>20:30</option>
+              <option>21:00</option><option>21:30</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Number of Guests</label>
+          <select required>
+            <option value="">Select guests</option>
+            <option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option>
+            <option>7+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Special Requests (optional)</label>
+          <textarea placeholder="Allergies, special occasions, seating preferences..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Request Reservation</button>
+      </form>
+      <div class="form-success">
+        <p style="font-size:2rem;margin-bottom:12px;">🔥</p>
+        <p><strong>Reservation received!</strong></p>
+        <p style="color:#888;margin-top:8px;font-size:0.85rem;">We'll confirm your booking via email shortly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       SUBSCRIBE
+       ============================ -->
+  <section id="subscribe">
+    <div class="subscribe-text">
+      <h2>Stay in the Loop</h2>
+      <p>Events, new menus, and exclusive offers — straight to your inbox.</p>
+    </div>
+    <form class="subscribe-form" id="subscribeForm">
+      <input class="subscribe-input" type="email" placeholder="your@email.com" required />
+      <button class="subscribe-btn" type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- ============================
+       CONTACT
+       ============================ -->
+  <section id="contact">
+    <div>
+      <h2 class="contact-info-title reveal">Find Us</h2>
+
+      <div class="contact-item reveal delay-1">
+        <div class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <div>
+          <p class="contact-item-label">Address</p>
+          <p class="contact-item-value">Academy Centre Courtyard<br/>Aberdeen, Scotland</p>
+        </div>
+      </div>
+
+      <div class="contact-item reveal delay-2">
+        <div class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <div>
+          <p class="contact-item-label">Email</p>
+          <p class="contact-item-value">info@casadelfuegobar.com</p>
+        </div>
+      </div>
+
+      <div class="contact-item reveal delay-3">
+        <div class="contact-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <div>
+          <p class="contact-item-label">Opening Hours</p>
+          <p class="contact-item-value">Coming Soon — Bookings opening shortly</p>
+        </div>
+      </div>
+
+      <div class="social-links reveal">
+        <a href="https://instagram.com/casadelfuegobars" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="map-placeholder reveal-right">
+      <div class="map-pin">📍</div>
+      <strong>Casa Del Fuego</strong>
+      <p style="color:var(--grey);font-size:0.8rem;">Academy Centre Courtyard, Aberdeen</p>
+      <a href="https://maps.google.com/?q=Academy+Centre+Courtyard+Aberdeen" target="_blank" rel="noopener" class="btn-primary" style="margin-top:16px;font-size:0.7rem;padding:10px 20px;">
+        Open in Google Maps
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+       ============================ -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" style="font-size:1.3rem;">Casa Del <span>Fuego</span></a>
+        <p>Aberdeen's most vibrant fiesta bar. Bold cocktails, great food, and unforgettable nights out at Academy Centre Courtyard.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#reservation">Reserve</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#menu">Mains</a></li>
+          <li><a href="#menu">Sides</a></li>
+          <li><a href="#menu">Desserts</a></li>
+          <li><a href="#menu">Drinks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://instagram.com/casadelfuegobars" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#subscribe">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Casa Del Fuego. All rights reserved. Aberdeen, Scotland.</p>
+      <p>Built with <span>♥</span> and fire.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
